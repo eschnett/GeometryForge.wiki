@@ -1,0 +1,1 @@
+- [https://arxiv.org/abs/1010.2427](https://arxiv.org/abs/1010.2427) Spherical Harmonic decomposition of the wave equation and evolved including the origin
