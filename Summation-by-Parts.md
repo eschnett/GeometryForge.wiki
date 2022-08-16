@@ -7,14 +7,18 @@ $$
 $$
 
 In order to numerically solve these equations however, we require some method of discretization in the domain of our problem, and appropriate approximations, so that only a finite number of operations are required to solve the problem. One common way to do this is to represent the functions on our domain with a finite number of grid points, and approximate the derivatives on this domain with finite-differencing approximations. How the finite differencing is done however is not unique, and many choices might be considered. Certain finite-differencing operators can be constructed to obey the discrete analog of integration by parts, summation by parts (SBP). Given such an operator $D$, and two function on the discrete domain $[a,b]$ represented with $n$ points and spacing $h$, the property of summation by parts look very similar to the continuous analog:
+
 $$
        \langle u, D v \rangle + \langle D u, v \rangle 
    & = u v\big|_a^b 
 $$
+
 where the $\langle\cdot,\cdot\rangle$ operator is the discrete integration approximation (or dot product) with norm $\sigma_{ij}$
+
 $$
     \langle u, v \rangle = h\sum_{i,j=1}^n \sigma_{ij} u_i v_j
 $$
+
 Using operators with this property assures that in the limit of infinite time resolution, conservation laws are obeyed even on the discrete domain. This an be proven to be closely related to well-posedness and numerical stability of conservative problems.
 
 
