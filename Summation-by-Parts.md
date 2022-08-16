@@ -20,7 +20,11 @@ $$
 
 Using operators with this property assures that in the limit of infinite time resolution, conservation laws are obeyed even on the discrete domain. This an be proven to be closely related to well-posedness and numerical stability of conservative problems and is thus very desirable. 
 
-In order to assert SBP is obeyed, at least one order of accuracy near the boundaries of the domain has to be sacrificed. For example, if in the interior of the domain we use second-order accurate centered finite differencing, then the SBP operator near the boundary can be at most first-order accurate. For many different cases, explicit SBP operators are given in the following:
+In order to assert SBP is obeyed, at least one order of accuracy near the boundaries of the domain has to be sacrificed. For example, if in the interior of the domain we use second-order accurate centered finite differencing, then the SBP operator near the boundary can be at most first-order accurate.
+
+# Coefficients of Operators and Norms
+
+For many different cases, explicit SBP operators are given in the following:
 
 - [https://arxiv.org/abs/gr-qc/0512001](https://arxiv.org/abs/gr-qc/0512001) SBP for multiblock systems
 
