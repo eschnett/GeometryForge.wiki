@@ -1,6 +1,6 @@
 # Introduction 
 
-Many Partial Differential Equations (PDEs) of importance to physics are conservative, that is that they have some quantities that remain conserved over time, usually denoted the 'energy' and/or the 'momentum'. This can only be proven with an application of integration by parts on the equations in the continuum. For example, for two functions $u$ and $v$ on a continuous domain spanning $[a,b]$, the following property holds 
+Many Partial Differential Equations (PDEs) of importance to physics are conservative, that is that they have some quantities that remain conserved over time, usually denoted the 'energy' and/or the 'momentum'. This can only be proven with an application of integration by parts on the equations in the continuum. For example, for two functions $u$ and $v$ on a 1D continuous domain spanning $[a,b]$, the following property holds 
 
 $$
        \int_a^b u(x) v'(x) \, dx + \int_a^b u'(x) v(x) \, dx  = u(x) v(x)\big|_a^b 
