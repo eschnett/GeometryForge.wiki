@@ -18,13 +18,18 @@ $$
     \langle u, v \rangle = h\sum_{i,j=1}^n \sigma_{ij} u_i v_j
 $$
 
-Using operators with this property assures that in the limit of infinite time resolution, conservation laws are obeyed even on the discrete domain. This an be proven to be closely related to well-posedness and numerical stability of conservative problems.
+Using operators with this property assures that in the limit of infinite time resolution, conservation laws are obeyed even on the discrete domain. This an be proven to be closely related to well-posedness and numerical stability of conservative problems and is thus very desirable. 
 
+In order to assert SBP is obeyed, at least one order of accuracy near the boundaries of the domain has to be sacrificed. For example, if in the interior of the domain we use second-order accurate centered finite differencing, then the SBP operator near the boundary can be at most first-order accurate. For many different cases, explicit SBP operators are given in the following:
 
 - [https://arxiv.org/abs/gr-qc/0512001](https://arxiv.org/abs/gr-qc/0512001) SBP for multiblock systems
+
+In order to find the explicit numerical values of the coefficients for these operators along with the norms, follow the link and under Download, click 'Other formats', and download the 'Source' format. Use a text editor to view the file, and you can read off the coefficients as directed in the appendix of the paper.
+
+
 - [https://arxiv.org/abs/gr-qc/0507004](https://arxiv.org/abs/gr-qc/0507004) SBP for multiblock systems (simple proof of stability via discrete energy method )
 
-# Introduction
+
 
 
 
