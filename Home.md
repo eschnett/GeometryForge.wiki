@@ -2,6 +2,7 @@ Welcome to the GeometryForge wiki!
 
 Here at the Geometry Forge, we have students and researchers working in the field of numerical relativity.
 
-Some subjects that are actively under consideration **Add your particular research area in a few words here**
+Some subjects that are actively under consideration: ***Add your particular research area in a few words here***
 
-**Conner Dailey** Numerical relativity in one dimension, in particular scalar fields around black holes with an inner domain boundary outside the horizon, with reflecting boundary conditions on the scalar field itself.
+### **Conner Dailey** 
+Numerical relativity in one dimension, in particular scalar fields around black holes with an inner domain boundary outside the horizon, with reflecting boundary conditions on the scalar field itself.
