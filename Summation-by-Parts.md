@@ -18,9 +18,44 @@ $$
     \langle u, v \rangle = h\sum_{i,j=1}^n \sigma_{ij} u_i v_j
 $$
 
+Moreover the operator $D$ must satisfy the SBP property
+
+$$
+W D + (W D)^T = W B
+$$
+where $W$ is the norm operator, T denotes transpose and $B$ is the Boundary operator. 
+The norm operator is associated with integration. Namely, one can integrate grid functions by
+$$
+f^i W_{ij} f^i
+$$ 
+
+-- How do these operators look like?
+For the cartesian case, lets assume a grid [0,4] with a grid spacing of $h=1$
+$$
+x_i = [0,1,2,3,4]
+$$
+Then the operators mentioned above will be
+$$
+W = h \textrm{diag}[\frac{1}{2},1,1,1,\frac{1}{2}]
+$$
+$$
+B = \frac{1}{h} \textrm{diag}[-1,0,0,0,1]
+$$
+$$
+D = \frac{1}{h} \begin{bmatrix}
+-1 & 1 & 0 &0 & 0\\ 
+\frac{1}{2} & 0 & \frac{1}{2} & 0 & 0\\
+0 & \frac{1}{2} & 0 & \frac{1}{2} & 0\\
+0 & 0 & \frac{1}{2} & 0 & \frac{1}{2}\\
+0 & 0 & 0 & -1 & 1
+\end{bmatrix}
+$$
+
+
+
 Using operators with this property assures that in the limit of infinite time resolution, conservation laws are obeyed even on the discrete domain. This an be proven to be closely related to well-posedness and numerical stability of conservative problems and is thus very desirable. 
 
-In order to assert SBP is obeyed, at least one order of accuracy near the boundaries of the domain has to be sacrificed. For example, if in the interior of the domain we use second-order accurate centered finite differencing, then the SBP operator near the boundary can be at most first-order accurate.
+In order to assert SBP is obeyed, at least one order of accuracy near the boundaries of the domain has to be sacrificed. For example, if in the interior of the domain we use second-order accurate centered finite differencing, then the SBP operator near the boundary can be at most first-order accurate. This can be shown with the energy method and see that if we keep the same order of accuracy at the boundaries, it results in injecting energy into the domain.
 
 # Coefficients of Operators and Norms
 
