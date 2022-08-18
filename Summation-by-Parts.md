@@ -29,18 +29,24 @@ $$
 f^i W_{ij} f^i
 $$ 
 
--- How do these operators look like?
+- What do these operators look like?
+
 For the cartesian case, lets assume a grid [0,4] with a grid spacing of $h=1$
+
 $$
 x_i = [0,1,2,3,4]
 $$
+
 Then the operators mentioned above will be
+
 $$
 W = h \textrm{diag}[\frac{1}{2},1,1,1,\frac{1}{2}]
 $$
+
 $$
 B = \frac{1}{h} \textrm{diag}[-1,0,0,0,1]
 $$
+
 $$
 D = \frac{1}{h} \begin{bmatrix}
 -1 & 1 & 0 &0 & 0\\ 
