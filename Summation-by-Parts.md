@@ -59,9 +59,10 @@ $$
 
 
 
-Using operators with this property assures that in the limit of infinite time resolution, conservation laws are obeyed even on the discrete domain. This an be proven to be closely related to well-posedness and numerical stability of conservative problems and is thus very desirable. 
+Using operators with this property assures that in the limit of infinite time resolution, conservation laws are obeyed even on the discrete domain. This an be proven to be closely related to well-posedness and numerical stability of conservative problems and is thus very desirable. (Since the SBP is a translation from the continuum to the discrete, using these operators allows us to use well posedness proofs from the continuum directly into our discrete problem.)
 
 In order to assert SBP is obeyed, at least one order of accuracy near the boundaries of the domain has to be sacrificed. For example, if in the interior of the domain we use second-order accurate centered finite differencing, then the SBP operator near the boundary can be at most first-order accurate. This can be shown with the energy method and see that if we keep the same order of accuracy at the boundaries, it results in injecting energy into the domain.
+
 
 # Coefficients of Operators and Norms
 
