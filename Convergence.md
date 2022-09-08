@@ -1,0 +1,1 @@
+- https://www.csc.kth.se/utbildning/kth/kurser/DN2255/ndiff13/ConvRate.pdf
