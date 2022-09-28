@@ -6,3 +6,6 @@ Some subjects that are actively under consideration: ***Add your particular rese
 
 ### **Conner Dailey** 
 Numerical relativity in one dimension, in particular scalar fields around black holes with an inner domain boundary outside the horizon, with reflecting boundary conditions on the scalar field itself.
+
+### **Stamatis Vretinaris**
+Working on numerical self force, Starting with the scalar self force and then proceed to the gravitational case. 
