@@ -12,18 +12,15 @@ $$
        \langle u, D v \rangle + \langle D u, v \rangle = u v\big|_a^b 
 $$
 
-where the $\langle\cdot,\cdot\rangle$ operator is the discrete integration approximation (or dot product) with norm $\sigma_{ij}$
-
+where the $\langle\cdot,\cdot\rangle$ operator is the discrete integration approximation (or dot product) with norm $\Sigma$ with elements $\sigma_{ij}$
 $$
-    \langle u, v \rangle = h\sum_{i,j=1}^n \sigma_{ij} u_i v_j
+    \langle u, v \rangle = \sum_{i,j=1}^n \sigma_{ij} u_i v_j
 $$
-
 Moreover the operator $D$ must satisfy the SBP property
-
 $$
-W D + (W D)^T = W B
+\Sigma D + (\Sigma D)^T = B
 $$
-where $W$ is the norm operator, T denotes transpose and $B$ is the Boundary operator. 
+where T denotes transpose and $B$ is the Boundary operator $B=\mathrm{diag}(-1,0,\dots,0,1)$. 
 The norm operator is associated with integration. Namely, one can integrate grid functions by
 $$
 f^i W_{ij} f^i
