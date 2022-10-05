@@ -32,6 +32,7 @@ $$
 
 The matrix $\Gamma$ has the values of $\sqrt{\gamma}$ injected along the diagonal. The operator $\nabla\equiv\Gamma^{-1}D\Gamma$ approximates the 3-divergence. The matrix $W\equiv\Sigma\Gamma$ is the new norm.
 
+# Second Order Operators
 
 The norm operator is associated with integration. Namely, one can integrate grid functions by
 
