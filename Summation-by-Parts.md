@@ -24,7 +24,15 @@ $$
 \Sigma D + (\Sigma D)^T = B
 $$
 
-where T denotes transpose and $B$ is the Boundary operator $B=\mathrm{diag}(-1,0,\dots,0,1)$. 
+where T denotes transpose and $B$ is the Boundary operator $B=\mathrm{diag}(-1,0,\dots,0,1)$. This SBP property assumes the norm is "Cartesian" however. To generalize this, we rewrite the above as
+
+$$
+     W \nabla + D^\mathrm{T}W = B\Gamma
+$$
+
+The matrix $\Gamma$ has the values of $\sqrt{\gamma}$ injected along the diagonal. The operator $\nabla\equiv\Gamma^{-1}D\Gamma$ approximates the 3-divergence. The matrix $W\equiv\Sigma\Gamma$ is the new norm.
+
+
 The norm operator is associated with integration. Namely, one can integrate grid functions by
 
 $$
