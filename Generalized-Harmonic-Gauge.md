@@ -1,3 +1,3 @@
-- https://arxiv.org/pdf/abs/0110013 Eq (7-10)
-- https://arxiv.org/pdf/abs/0512093 Eq(5)
-- https://arxiv.org/pdf/abs/0407110
+- https://arxiv.org/abs/0110013 Eq (7-10)
+- https://arxiv.org/abs/0512093 Eq(5)
+- https://arxiv.org/abs/0407110
