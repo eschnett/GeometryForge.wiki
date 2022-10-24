@@ -8,7 +8,7 @@ Some subjects that are actively under consideration: ***Add your particular rese
 Numerical relativity in one dimension, in particular scalar fields around black holes with an inner domain boundary outside the horizon, with reflecting boundary conditions on the scalar field itself.
 
 ### **Stamatis Vretinaris**
-Working on numerical self force, Starting with the scalar self force and then proceed to the gravitational case. 
+Summation by Parts Operators (SBP) for spherical symmetry and numerical self force.
 
 ### **Lucas T. Sanches**
 Implementing a Multipatch System in `CarpetX`. Also interested in scalar field scattering by black hole binaries, superradiance and energy extraction from binary systems.
