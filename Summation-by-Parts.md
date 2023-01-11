@@ -9,7 +9,7 @@ $$
      \int_V \nabla_i F^i \sqrt{\gamma}  d^3x = \oint_{\partial V} n_iF^i\sqrt{s} d^2\xi,
 $$
 
-where the determinants of the metric on $V$ and $\partial V$ are $\gamma$ and $s$ respectively and $n_i$ is the unit normal to the boundary $\partial V$. If the vector field is represented by a scalar part and a vector part like $F^i=u v^i$, in spherical symmetry on a domain spanning $r\in[a,b]$., this property can be written as
+where the determinants of the metric on $V$ and $\partial V$ are $\gamma$ and $s$ respectively and $n_i$ is the unit normal to the boundary $\partial V$. If the vector field is represented by a scalar part and a vector part like $F^i=u v^i$, in spherical symmetry on a domain spanning $r\in[a,b]$, this property can be written as
 
 $$
      \int^b_a u\nabla_r v^r \sqrt{\gamma} dr+\int^b_a (\partial_r u)v^r \sqrt{\gamma} dr = uv^r\sqrt{\gamma}|_a^b
