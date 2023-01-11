@@ -21,19 +21,19 @@ which can be thought of as the covariant version of integration by parts in 1-di
 For our spatial domain $r\in[a,b]$ we define a grid where all functions will be sampled with $n$ points spaced by a distance $h$. An $n\times n$ finite differencing operator $D$ paired with a symmetric and positive definite $n\times n$ norm operator $\Sigma$ are said to satisfy SBP if 
 
 $$
-     \Sigma D + D^{\rm T}\Sigma = B\,,
+     \Sigma D + D^{\rm T}\Sigma = B,
 $$
 
 where the boundary operator $B=\mathrm{diag}(-1,0,\dots,0,1)$. In order for this property to mimic the covariant integration by parts property, we insert a matrix $\Gamma$ with the values of $\sqrt{\gamma}$ injected along the diagonal:
 
 $$
-     W \nabla + D^{\rm T}W = B\Gamma\,.
+     W \nabla + D^{\rm T}W = B\Gamma.
 $$
 
 The operator $\nabla \equiv \Gamma^{-1}D\Gamma$ approximates the covariant 3-divergence of 3-vectors, the operator $D$ approximates the covariant scalar gradient, and $W\equiv\Sigma\Gamma$ is the covariant norm operator and approximates covariant integration. Then, in one spatial dimension, for a scalar grid function $u$ and the one non-zero component of a 3-vector grid function $v^r$, 
 
 $$
-u^\mathrm{T}W \nabla v^r + (D u)^\mathrm{T}W v^r  = u v^r\sqrt{\gamma}\Big|_a^b\,,\label{Eq:General_SBP}
+u^\mathrm{T}W \nabla v^r + (D u)^\mathrm{T}W v^r  = u v^r\sqrt{\gamma}\Big|_a^b,
 $$
 
 which directly mimics the continuous covariant integration by parts property.
