@@ -3,7 +3,7 @@
 In a 3-dimensional domain $V$ with coordinates $x$ and the 2-dimensional boundary of that domain $\partial V$ with coordinates $\xi$, the covariant Gauss's theorem states that for a vector field $F^i$
 
 $$
-     \int_V \nabla_i F^i \sqrt{\gamma} \. d^3x = \oint_{\partial V} n_iF^i\sqrt{s} d^2\xi\,.
+     \int_V \nabla_i F^i \sqrt{\gamma}  d^3x = \oint_{\partial V} n_iF^i\sqrt{s} d^2\xi,
 $$
 
 where the determinants of the metric on $V$ and $\partial V$ are $\gamma$ and $s$ respectively and $n_i$ is the unit normal to the boundary $\partial V$. If the vector field is represented by a scalar part and a vector part like $F^i=u v^i$, in spherical symmetry, this property can be written as
