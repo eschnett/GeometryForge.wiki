@@ -1,5 +1,16 @@
 # Introduction 
 
+In a 3-dimensional domain $V$ with coordinates $x$ and the 2-dimensional boundary of that domain $\partial V$ with coordinates $\xi$, the covariant Gauss's theorem states that for a vector field $F^i$
+$$
+     \int_V \nabla_i F^i \sqrt{\gamma}\, d^3x = \oint_{\partial V} n_iF^i\sqrt{s}\, d^2\xi\,.
+$$
+where the determinants of the metric on $V$ and $\partial V$ are $\gamma$ and $s$ respectively and $n_i$ is the unit normal to the boundary $\partial V$. If the vector field is represented by a scalar part and a vector part like $F^i=u v^i$, in spherical symmetry, this property can be written as
+$$
+     \int^b_a u\nabla_r v^r \sqrt{\gamma}\, dr+\int^b_a (\partial_r u)v^r \sqrt{\gamma}\, dr = uv^r\sqrt{\gamma}\Big|_a^b
+$$
+which can be thought of as the covariant version of integration by parts in 1-dimension.
+
+
 Many Partial Differential Equations (PDEs) of importance to physics are conservative, that is that they have some quantities that remain conserved over time, usually denoted the 'energy' and/or the 'momentum'. This can only be proven with an application of integration by parts on the equations in the continuum. For example, for two functions $u$ and $v$ on a 1D continuous domain spanning $[a,b]$, the following property holds 
 
 $$
