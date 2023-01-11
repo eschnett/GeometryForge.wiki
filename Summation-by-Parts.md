@@ -33,7 +33,7 @@ $$
 The operator $\nabla \equiv \Gamma^{-1}D\Gamma$ approximates the covariant 3-divergence of 3-vectors, the operator $D$ approximates the covariant scalar gradient, and $W\equiv\Sigma\Gamma$ is the covariant norm operator and approximates covariant integration. Then, in one spatial dimension, for a scalar grid function $u$ and the one non-zero component of a 3-vector grid function $v^r$, 
 
 $$
-u^\mathrm{T}W \nabla v^r + (D u)^\mathrm{T}W v^r  = u v^r\sqrt{\gamma}\Big|_a^b,
+u^\mathrm{T}W \nabla v^r + (D u)^\mathrm{T}W v^r  = u v^r\sqrt{\gamma}|_a^b,
 $$
 
 which directly mimics the continuous covariant integration by parts property.
