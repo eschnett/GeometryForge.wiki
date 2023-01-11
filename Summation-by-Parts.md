@@ -1,12 +1,15 @@
 # Introduction 
 
+
+Many Partial Differential Equations (PDEs) of importance to physics are conservative, that is that they have some quantities that remain conserved over time, usually denoted the 'energy' and/or the 'momentum'. This can only be proven with an application of integration by parts on the equations in the continuum. 
+
 In a 3-dimensional domain $V$ with coordinates $x$ and the 2-dimensional boundary of that domain $\partial V$ with coordinates $\xi$, the covariant Gauss's theorem states that for a vector field $F^i$
 
 $$
      \int_V \nabla_i F^i \sqrt{\gamma}  d^3x = \oint_{\partial V} n_iF^i\sqrt{s} d^2\xi,
 $$
 
-where the determinants of the metric on $V$ and $\partial V$ are $\gamma$ and $s$ respectively and $n_i$ is the unit normal to the boundary $\partial V$. If the vector field is represented by a scalar part and a vector part like $F^i=u v^i$, in spherical symmetry, this property can be written as
+where the determinants of the metric on $V$ and $\partial V$ are $\gamma$ and $s$ respectively and $n_i$ is the unit normal to the boundary $\partial V$. If the vector field is represented by a scalar part and a vector part like $F^i=u v^i$, in spherical symmetry on a domain spanning $r\in[a,b]$., this property can be written as
 
 $$
      \int^b_a u\nabla_r v^r \sqrt{\gamma} dr+\int^b_a (\partial_r u)v^r \sqrt{\gamma} dr = uv^r\sqrt{\gamma}|_a^b
@@ -15,37 +18,27 @@ $$
 which can be thought of as the covariant version of integration by parts in 1-dimension.
 
 
-Many Partial Differential Equations (PDEs) of importance to physics are conservative, that is that they have some quantities that remain conserved over time, usually denoted the 'energy' and/or the 'momentum'. This can only be proven with an application of integration by parts on the equations in the continuum. For example, for two functions $u$ and $v$ on a 1D continuous domain spanning $[a,b]$, the following property holds 
+For our spatial domain $r\in[a,b]$ we define a grid where all functions will be sampled with $n$ points spaced by a distance $h$. An $n\times n$ finite differencing operator $D$ paired with a symmetric and positive definite $n\times n$ norm operator $\Sigma$ are said to satisfy SBP if 
 
 $$
-       \int_a^b u(x) v'(x) dx + \int_a^b u'(x) v(x) dx  = u(x) v(x)\big|_a^b 
+     \Sigma D + D^{\rm T}\Sigma = B\,,
 $$
 
-In order to numerically solve conservative PDEs however, we require some method of discretization in the domain of our problem, and appropriate approximations, so that only a finite number of operations are required to solve the problem. One common way to do this is to represent the functions on our domain with a finite number of grid points, and approximate the derivatives on this domain with finite-differencing approximations. How the finite differencing is done however is not unique, and many choices might be considered. Certain finite-differencing operators can be constructed to obey the discrete analog of integration by parts, summation by parts (SBP). Given such an operator $D$, and two functions $u$ and $v$ on the discrete domain $[a,b]$ represented with $n$ grid points and with spacing $h$, the property of summation by parts looks very similar to the continuous analog:
+where the boundary operator $B=\mathrm{diag}(-1,0,\dots,0,1)$. In order for this property to mimic the covariant integration by parts property, we insert a matrix $\Gamma$ with the values of $\sqrt{\gamma}$ injected along the diagonal:
 
 $$
-       \langle u, D v \rangle + \langle D u, v \rangle = u v\big|_a^b 
+     W \nabla + D^{\rm T}W = B\Gamma\,.
 $$
 
-where the $\langle\cdot,\cdot\rangle$ operator is the discrete integration approximation (or dot product) with norm $\Sigma$ with elements $\sigma_{ij}$
+The operator $\nabla \equiv \Gamma^{-1}D\Gamma$ approximates the covariant 3-divergence of 3-vectors, the operator $D$ approximates the covariant scalar gradient, and $W\equiv\Sigma\Gamma$ is the covariant norm operator and approximates covariant integration. Then, in one spatial dimension, for a scalar grid function $u$ and the one non-zero component of a 3-vector grid function $v^r$, 
 
 $$
-    \langle u, v \rangle = \sum_{i,j=1}^n \sigma_{ij} u_i v_j
+u^\mathrm{T}W \nabla v^r + (D u)^\mathrm{T}W v^r  = u v^r\sqrt{\gamma}\Big|_a^b\,,\label{Eq:General_SBP}
 $$
 
-Moreover the operator $D$ must satisfy the SBP property
+which directly mimics the continuous covariant integration by parts property.
 
-$$
-\Sigma D + (\Sigma D)^T = B
-$$
 
-where T denotes transpose and $B$ is the Boundary operator $B=\mathrm{diag}(-1,0,\dots,0,1)$. This SBP property assumes the norm is "Cartesian" however. To generalize this, we rewrite the above as
-
-$$
-     W \nabla + D^\mathrm{T}W = B\Gamma
-$$
-
-The matrix $\Gamma$ has the values of $\sqrt{\gamma}$ injected along the diagonal. The operator $\nabla\equiv\Gamma^{-1}D\Gamma$ approximates the 3-divergence. The matrix $W\equiv\Sigma\Gamma$ is the new norm.
 
 # Second Order Operators
 
