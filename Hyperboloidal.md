@@ -11,3 +11,6 @@
 - Maybe chapter 2 in Anil Zenginoglu's PhD thesis: [https://arxiv.org/abs/0711.0873](https://arxiv.org/abs/0711.0873)
 
 - Perhaps Alex Vano-Vinuales' PhD thesis: [https://arxiv.org/abs/1512.00776](https://arxiv.org/abs/1512.00776)
+
+
+- Anil's post: Wave Equation on Unbounded Domains [https://anilzen.github.io/post/2023/waves-on-unbounded-domains/](https://anilzen.github.io/post/2023/waves-on-unbounded-domains/)
